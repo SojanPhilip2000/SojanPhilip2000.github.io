@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sojan Philip, Director</title>
+  <meta name="description" content="Portfolio of Sojan Philip, writer and director of short films, documentaries and music videos.">
+  <meta name="theme-color" content="#0b0a09">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#reel">Skip to work</a>
+
+  <!-- Atmosphere -->
+  <div class="fx fx-grain" aria-hidden="true"></div>
+  <div class="fx fx-vignette" aria-hidden="true"></div>
+  <div class="fx fx-flicker" aria-hidden="true"></div>
+
+  <!-- Intro: countdown leader + slate (once per session) -->
+  <div class="intro" id="intro" hidden aria-hidden="true">
+    <div class="leader">
+      <div class="leader__sweep"></div>
+      <div class="leader__cross"></div>
+      <span class="leader__num" id="leaderNum">3</span>
+    </div>
+    <div class="slate" id="slate">
+      <div class="slate__clapper"><span></span></div>
+      <div class="slate__board">
+        <div><small>PROD.</small><span>PORTFOLIO</span></div>
+        <div><small>DIRECTOR</small><span data-profile="name">Sojan Philip</span></div>
+        <div class="slate__row"><div><small>SCENE</small><span>01</span></div><div><small>TAKE</small><span>01</span></div><div><small>ROLL</small><span>A</span></div></div>
+      </div>
+    </div>
+    <button class="intro__skip" id="introSkip" type="button">Skip intro ⏭</button>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#top"><span data-profile="name">Sojan Philip</span><span class="brand__role"> · <span data-profile="role">Director</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#reel">Work</a>
+      <a href="#script">Script</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="rec" aria-hidden="true"><i></i>REC</span>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="hero__kicker">Writer · Director</p>
+      <h1 class="hero__title" data-profile="name">Sojan Philip</h1>
+      <p class="hero__tagline" data-profile="tagline"></p>
+      <a class="hero__cue" href="#reel">Roll the reel <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="reel" id="reel" aria-labelledby="reelTitle">
+      <div class="reel__sticky">
+        <div class="reel__head">
+          <h2 id="reelTitle">Selected Work</h2>
+          <p class="reel__hint" id="reelHint">Scroll to advance the reel <span aria-hidden="true">→</span></p>
+        </div>
+
+        <div class="reel__viewport" id="viewport">
+          <div class="film" id="track">
+            <div class="film__edge film__edge--top" aria-hidden="true"></div>
+            <ol class="strip" id="strip"></ol>
+            <div class="film__edge film__edge--bottom" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="reel__hud" aria-hidden="true">
+          <span class="hud__counter">FRAME <b id="hudCur">01</b> / <span id="hudTotal">00</span></span>
+          <span class="hud__bar"><span id="hudBar"></span></span>
+          <span class="hud__tc" id="hudTc">00:00:00:00</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="showing" id="showing" aria-labelledby="showingTitle">
+      <div class="showing__head">
+        <p class="eyebrow">NOW SHOWING</p>
+        <h2 class="showing__title" id="showingTitle"></h2>
+        <p class="showing__meta" id="showingMeta"></p>
+      </div>
+      <div class="showing__screen" id="showingScreen"></div>
+      <p class="showing__note" id="showingNote"></p>
+    </section>
+
+    <section class="script" id="script" aria-labelledby="scriptTitle">
+      <div class="script__head">
+        <p class="eyebrow">SCREENPLAY</p>
+        <h2 id="scriptTitle">The Script</h2>
+        <p class="script__meta" id="scriptMeta"></p>
+        <p class="script__logline" id="scriptLogline"></p>
+        <p class="script__cast" id="scriptCast"></p>
+        <div class="script__actions">
+          <a class="btn" id="scriptRead" target="_blank" rel="noopener">Read the full script ↗</a>
+          <a class="btn btn--ghost" id="scriptDownload" download>Download PDF</a>
+        </div>
+      </div>
+      <div class="carousel__head">
+        <h3 class="script__sub" id="storyboardTitle">Storyboard</h3>
+        <div class="carousel__nav">
+          <span class="carousel__count" aria-hidden="true"><b id="storyCur">01</b> / <span id="storyTotal">09</span></span>
+          <button class="carousel__btn" id="storyPrev" type="button" aria-controls="storyboard" aria-label="Previous frames">←</button>
+          <button class="carousel__btn" id="storyNext" type="button" aria-controls="storyboard" aria-label="Next frames">→</button>
+        </div>
+      </div>
+      <ol class="storyboard" id="storyboard" tabindex="0" aria-labelledby="storyboardTitle"></ol>
+      <div class="carousel__bar" aria-hidden="true"><span id="storyBar"></span></div>
+      <details class="script__reader" id="scriptReader">
+        <summary>Read the script on this page</summary>
+        <iframe id="scriptFrame" title="Script (PDF)"></iframe>
+      </details>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="aboutTitle">
+      <figure class="about__portrait">
+        <img id="portrait" src="" alt="Portrait of Sojan Philip" width="800" height="1000" loading="lazy">
+        <figcaption data-profile="location"></figcaption>
+      </figure>
+      <div class="about__body">
+        <p class="eyebrow">INT. ABOUT, DAY</p>
+        <h2 id="aboutTitle">About</h2>
+        <div id="bio" class="about__bio"></div>
+        <blockquote class="about__statement">
+          <p data-profile="statement"></p>
+          <footer>Director's statement</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="credits" id="contact" aria-labelledby="contactTitle">
+      <h2 id="contactTitle" class="visually-hidden">Contact</h2>
+      <div class="credits__roll" id="creditsRoll"></div>
+      <p class="credits__end">THE END<span>…for now.</span></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> <span data-profile="name">Sojan Philip</span></span>
+    <span>No frames were harmed in the making of this website.</span>
+  </footer>
+
+  <!-- Fullscreen player -->
+  <dialog class="player" id="player" aria-labelledby="playerTitle">
+    <button class="player__close" id="playerClose" type="button" aria-label="Close player">✕</button>
+    <div class="player__screen" id="playerScreen"></div>
+    <div class="player__info">
+      <div>
+        <p class="player__meta" id="playerMeta"></p>
+        <h2 class="player__title" id="playerTitle"></h2>
+        <p class="player__logline" id="playerLogline"></p>
+        <ul class="laurels laurels--small" id="playerLaurels"></ul>
+      </div>
+      <dl class="player__credits" id="playerCredits"></dl>
+    </div>
+  </dialog>
+
+  <noscript><p class="noscript">This portfolio needs JavaScript to load the film reel.</p></noscript>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
